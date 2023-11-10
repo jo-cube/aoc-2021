@@ -1,5 +1,6 @@
 pub mod day1;
 pub mod day2;
+pub mod day3;
 pub mod utils;
 
 pub fn add(left: usize, right: usize) -> usize {
@@ -40,5 +41,17 @@ mod tests {
 
         let answer = day2::puzzle2::solution(read_file(path));
         assert_eq!(answer, 1568138742);
+    }
+
+    #[ignore]
+    #[test]
+    fn day3() {
+        let path = "src/day3/input.txt";
+
+        let answer = day3::puzzle1::solution(read_file(path));
+        assert_eq!(answer, 3885894);
+
+        let answer = day3::puzzle2::solution(read_file(path));
+        assert_eq!(answer, 4375225);
     }
 }
