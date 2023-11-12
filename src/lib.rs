@@ -4,6 +4,7 @@ pub mod day3;
 pub mod day4;
 pub mod day5;
 pub mod day6;
+pub mod day7;
 pub mod utils;
 
 pub fn add(left: usize, right: usize) -> usize {
@@ -92,5 +93,17 @@ mod tests {
 
         let answer = day6::puzzle::solution::<256>(read_file(path));
         assert_eq!(answer, 1572643095893);
+    }
+
+    #[ignore]
+    #[test]
+    fn day7() {
+        let path = "src/day7/input.txt";
+
+        let answer = day7::puzzle::solution::<false>(read_file(path));
+        assert_eq!(answer, 352997);
+
+        let answer = day7::puzzle::solution::<true>(read_file(path));
+        assert_eq!(answer, 101571302);
     }
 }
