@@ -3,6 +3,7 @@ pub mod day10;
 pub mod day11;
 pub mod day12;
 pub mod day13;
+pub mod day14;
 pub mod day2;
 pub mod day3;
 pub mod day4;
@@ -186,5 +187,17 @@ mod tests {
         let actual = read_multiline_string(&answer).map(|line| line.as_ref().to_string());
         let expected = read_file("src/day13/output2.txt").map(|line| line.as_ref().to_string());
         assert!(actual.eq(expected));
+    }
+
+    #[ignore]
+    #[test]
+    fn day14() {
+        let path = "src/day14/input.txt";
+
+        let answer = day14::puzzle::solution::<10>(read_file(path));
+        assert_eq!(answer, 2602);
+
+        let answer = day14::puzzle::solution::<40>(read_file(path));
+        assert_eq!(answer, 2942885922173);
     }
 }
