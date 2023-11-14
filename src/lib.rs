@@ -2,6 +2,7 @@ pub mod day1;
 pub mod day10;
 pub mod day11;
 pub mod day12;
+pub mod day13;
 pub mod day2;
 pub mod day3;
 pub mod day4;
@@ -18,7 +19,7 @@ pub fn add(left: usize, right: usize) -> usize {
 
 #[cfg(test)]
 mod tests {
-    use crate::utils::read_file;
+    use crate::utils::{read_file, read_multiline_string};
 
     use super::*;
 
@@ -170,5 +171,20 @@ mod tests {
 
         let answer = day12::puzzle2::solution(read_file(path));
         assert_eq!(answer, 122880);
+    }
+
+    #[ignore]
+    #[test]
+    fn day13() {
+        let path = "src/day13/input.txt";
+
+        let answer = day13::puzzle1::solution(read_file(path));
+        assert_eq!(answer, 745);
+
+        let answer = day13::puzzle2::solution(read_file(path));
+
+        let actual = read_multiline_string(&answer).map(|line| line.as_ref().to_string());
+        let expected = read_file("src/day13/output2.txt").map(|line| line.as_ref().to_string());
+        assert!(actual.eq(expected));
     }
 }
