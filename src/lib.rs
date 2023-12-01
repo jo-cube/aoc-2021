@@ -8,6 +8,7 @@ pub mod day15;
 pub mod day16;
 pub mod day17;
 pub mod day18;
+pub mod day19;
 pub mod day2;
 pub mod day3;
 pub mod day4;
@@ -251,5 +252,17 @@ mod tests {
 
         let answer = day18::puzzle2::solution(read_file(path));
         assert_eq!(answer, 4917);
+    }
+
+    #[ignore]
+    #[test]
+    fn day19() {
+        let path = "src/day19/input.txt";
+
+        let answer = day19::puzzle1::solution(read_file(path));
+        assert_eq!(answer, 320);
+
+        let answer = day19::puzzle2::solution(read_file(path));
+        assert_eq!(answer, 9655);
     }
 }
