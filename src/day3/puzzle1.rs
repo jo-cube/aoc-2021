@@ -20,7 +20,7 @@ pub fn solution(mut reader: impl Iterator<Item = impl AsRef<str>>) -> usize {
     for count in counts.into_iter() {
         gamma <<= 1;
         epsilon <<= 1;
-        if *count > cutoff {
+        if count > cutoff {
             gamma += 1;
         } else {
             epsilon += 1;
